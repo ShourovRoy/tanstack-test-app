@@ -1,0 +1,1 @@
+ALTER TABLE "users" ADD COLUMN "pass" varchar(255);

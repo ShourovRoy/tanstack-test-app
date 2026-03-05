@@ -17,6 +17,14 @@ const config = defineConfig({
     tanstackStart(),
     viteReact(),
   ],
+  build: {
+    rollupOptions: {
+      external: ['argon2'],
+    },
+  },
+  ssr: {
+    external: ['argon2'],
+  },
 })
 
 export default config
