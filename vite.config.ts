@@ -13,7 +13,7 @@ const config = defineConfig({
     devtools(),
     nitro({
       rollupConfig: {
-        external: [/^@sentry\//],
+        external: [/^@sentry\//, 'argon2'],
       },
     }),
     tsconfigPaths({ projects: ['./tsconfig.json'] }),
