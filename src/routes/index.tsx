@@ -34,6 +34,7 @@ function App() {
         onSubmit={async (e) => {
           e.stopPropagation()
           e.preventDefault()
+          formC.handleSubmit()
         }}
         action=""
         method="post"
