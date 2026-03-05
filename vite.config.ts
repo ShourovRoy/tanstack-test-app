@@ -11,7 +11,11 @@ import { nitro } from 'nitro/vite'
 const config = defineConfig({
   plugins: [
     devtools(),
-    nitro({ rollupConfig: { external: [/^@sentry\//] } }),
+    nitro({
+      rollupConfig: {
+        external: [/^@sentry\//],
+      },
+    }),
     tsconfigPaths({ projects: ['./tsconfig.json'] }),
     tailwindcss(),
     tanstackStart(),
@@ -24,6 +28,11 @@ const config = defineConfig({
   },
   ssr: {
     external: ['argon2'],
+  },
+  nitro: {
+    rollupConfig: {
+      external: ['argon2'],
+    },
   },
 })
 
